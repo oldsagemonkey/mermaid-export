@@ -1,0 +1,9 @@
+{
+  "id": "mermaid-export",
+  "name": "Mermaid Export",
+  "version": "1.1.0",
+  "minAppVersion": "1.15.0",
+  "description": "Export rendered Mermaid diagrams as transparent SVG or PNG on desktop and mobile.",
+  "author": "Old Sage Monkey",
+  "isDesktopOnly": false
+}

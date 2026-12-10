@@ -1,0 +1,5 @@
+.is-mobile .mermaid svg {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
